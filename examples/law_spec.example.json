@@ -1,0 +1,46 @@
+{
+  "title": "Statute Compilation",
+  "subtitle": "Case No. (20XX) X-Court-Admin-First-No.XX",
+  "spec": [
+    {
+      "category": "I. Procedural Law",
+      "laws": [
+        {
+          "label": "Administrative Procedure Law",
+          "match": ["行政诉讼法"],
+          "exclude": ["解释", "证据"],
+          "articles": [10, 34, 70, 90]
+        },
+        {
+          "label": "Provisions on Evidence in Administrative Litigation",
+          "match": ["行政诉讼证据若干问题"],
+          "articles": "ALL"
+        }
+      ]
+    },
+    {
+      "category": "II. Substantive Law",
+      "laws": [
+        {
+          "label": "Circular Economy Promotion Law",
+          "match": ["循环经济促进法"],
+          "articles": [10, 18, [50, 2]]
+        },
+        {
+          "label": "Some Regulation (whole document, kept as image)",
+          "pdf": "regulation_scanned.pdf",
+          "as_image": true,
+          "pages": "1-"
+        },
+        {
+          "label": "Municipal Authority List (Excel, selected sheets)",
+          "xlsx": "authority_list.xlsx",
+          "sheets": [
+            { "name": "行政许可", "rows": 200, "include": true },
+            { "name": "行政处罚", "rows": 3000, "limit": 100, "include": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Evidence Analysis",
+  "subtitle": "Case No. (20XX) X-Court-Admin-First-No.XX",
+  "evidence": [
+    {
+      "category": "I. Evidence cited in the penalty decision",
+      "description": "Optional note describing this category.",
+      "items": [
+        {
+          "id": "E-A01",
+          "name": "On-site inspection photos",
+          "source": "Respondent",
+          "type": "Audio-visual material",
+          "status": "Submitted (copy)",
+          "cited_in_penalty": true,
+          "defect": "1. No original provided; 2. No timestamp or signature; 3. Purpose inconsistent across cases.",
+          "ref_v7": "lines 29, 37, 260",
+          "files": ["E-A01_photos.pdf"],
+          "as_image": true,
+          "pages": "1-"
+        },
+        {
+          "id": "E-A02",
+          "name": "Interview record",
+          "source": "Respondent",
+          "type": "Statement",
+          "status": "Submitted",
+          "cited_in_penalty": false,
+          "issue": "Only partial admission; does not cover all equipment or time periods.",
+          "key_finding": "Supports limited scope only.",
+          "ref_v7": "lines 80-95"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Evidence List (Base Evidence)",
+  "subtitle": "Case No. (20XX) X-Court-Admin-First-No.XX",
+  "spec": [
+    {
+      "category": "I. Judgments",
+      "evidences": [
+        {
+          "label": "First-instance Administrative Judgment",
+          "desc": "First-instance judgment. Brief summary of holding goes here.",
+          "txt": "judgment_first.txt",
+          "pdf": "judgment_first.pdf",
+          "pages": "1-"
+        },
+        {
+          "label": "Appeal Petition (DOCX body)",
+          "desc": "Appellant's petition. Summary of grounds for appeal.",
+          "docx": "appeal_petition.docx",
+          "pages": "1-"
+        }
+      ]
+    },
+    {
+      "category": "II. Hearing Transcripts",
+      "evidences": [
+        {
+          "label": "Full Hearing Transcript (multi-PDF folder)",
+          "desc": "All transcript volumes concatenated in order.",
+          "pdf_dir": "transcripts/volume_set",
+          "pages": "1-"
+        },
+        {
+          "label": "Second-instance Hearing Transcript (single page)",
+          "desc": "Only the key page extracted.",
+          "pdf": "hearing_second.pdf",
+          "pages": "4,100"
+        }
+      ]
+    },
+    {
+      "category": "III. Statements",
+      "evidences": [
+        {
+          "label": "Statement with scanned images (image folder)",
+          "desc": "Issued by the relevant authority; attached as scanned images.",
+          "jpg_dir": "statements/images",
+          "txt": "statement.txt",
+          "pages": "1-"
+        }
+      ]
+    }
+  ]
+}

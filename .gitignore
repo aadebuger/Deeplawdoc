@@ -1,0 +1,25 @@
+# Generated output
+*.pdf
+*.docx
+!examples/**/*.docx
+
+# Private case data — never commit real specs/sources
+/law/
+/evidence/
+/transcripts/
+/statements/
+spec.json
+spec_*.json
+evidence_spec*.json
+!examples/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
